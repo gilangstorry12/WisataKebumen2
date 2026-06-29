@@ -93,6 +93,7 @@ Backend Integration
 - Google Sheets API (via Apps Script)
 
 # Demo Aplikasi
+Link Video Demo Aplikasi : https://youtu.be/BgVSUr2yhug?si=HdBIxfBP-OaV0SXi
 
 # ✨ Fitur
 
